@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find Interact clubs near you. Search our global directory of Interact clubs and connect with young leaders in your community.">
+    <meta name="keywords" content="Interact clubs, find clubs, Rotary youth, service clubs, local Interact, global directory">
+    <meta name="author" content="Interact Global Hub">
+    <title>Find a Club - Interact Global Hub</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Find a Club - Interact Global Hub">
+    <meta property="og:description" content="Search our global directory of Interact clubs and connect with young leaders in your community.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sammychings27.xyz/find-a-club/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/style.css" as="style">
+    <link rel="preload" href="/assets/js/script.js" as="script">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="/index.html" class="nav-logo" aria-label="Interact Global Hub Home">
+                <span>Interact Global Hub</span>
+            </a>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="/index.html" class="nav-link">Home</a></li>
+                <li><a href="/about/index.html" class="nav-link">About Interact</a></li>
+                <li><a href="/find-a-club/index.html" class="nav-link active">Find a Club</a></li>
+                <li><a href="/projects/index.html" class="nav-link">Projects</a></li>
+                <li><a href="/resources/index.html" class="nav-link">Resources</a></li>
+                <li><a href="/add-clubs/index.html" class="nav-link">Add Clubs</a></li>
+                <li><a href="/programmer/sammychings.html" class="nav-link">About Developer</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <div class="hero-content">
+            <h1>Find an Interact Club</h1>
+            <p class="hero-subtitle">Explore Interact Clubs across the world and connect with your nearest club</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Search Section -->
+        <section class="section section-light" aria-labelledby="search-clubs">
+            <div class="container">
+                <div class="fade-in-up">
+                    <h2 id="search-clubs" class="text-center">Search for Clubs</h2>
+                    <p class="text-center" style="max-width: 600px; margin: 0 auto 3rem;">
+                        Use our interactive directory to find Interact clubs near you or explore clubs around the world.
+                    </p>
+                </div>
+                
+                <!-- Search Form -->
+                <div class="card fade-in-up" style="max-width: 800px; margin: 0 auto;">
+                    <form id="club-search-form">
+                        <div class="grid grid-2">
+                            <div class="form-group">
+                                <label for="search-country" class="form-label">Country</label>
+                                <select id="search-country" class="form-select" required>
+                                    <option value="">Select a country</option>
+                                    <option value="usa">United States</option>
+                                    <option value="uk">United Kingdom</option>
+                                    <option value="canada">Canada</option>
+                                    <option value="australia">Australia</option>
+                                    <option value="india">India</option>
+                                    <option value="brazil">Brazil</option>
+                                    <option value="japan">Japan</option>
+                                    <option value="germany">Germany</option>
+                                    <option value="france">France</option>
+                                    <option value="south-africa">South Africa</option>
+                                    <option value="mexico">Mexico</option>
+                                    <option value="argentina">Argentina</option>
+                                    <option value="kenya">Kenya</option>
+                                    <option value="philippines">Philippines</option>
+                                    <option value="nigeria">Nigeria</option>
+                                    <option value="pakistan">Pakistan</option>
+                                    <option value="bangladesh">Bangladesh</option>
+                                    <option value="russia">Russia</option>
+                                    <option value="china">China</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="search-city" class="form-label">City or Region</label>
+                                <input type="text" id="search-city" class="form-input" placeholder="Enter city name">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="search-district" class="form-label">Rotary District (Optional)</label>
+                            <input type="text" id="search-district" class="form-input" placeholder="e.g., District 9210">
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary">Search Clubs</button>
+                            <button type="button" class="btn btn-outline" onclick="resetSearch()">Reset</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Clubs Section -->
+        <section class="section" aria-labelledby="featured-clubs">
+            <div class="container">
+                <h2 id="featured-clubs" class="text-center fade-in-up">Featured Clubs</h2>
+                <p class="text-center fade-in-up" style="max-width: 600px; margin: 0 auto 3rem;">
+                    Meet some of our outstanding Interact clubs making a difference in their communities.
+                </p>
+                
+                <div class="grid grid-3" id="clubs-grid">
+                    <!-- Club Card 1 -->
+                    <article class="card fade-in-up club-card">
+                        <div style="height: 150px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            <span>IA</span>
+                        </div>
+                        <h3 class="card-title">Interact Club of Harare</h3>
+                        <p class="card-description">
+                            <strong>Location:</strong> Harare, Zimbabwe<br>
+                            <strong>District:</strong> 9210<br>
+                            <strong>Members:</strong> 45
+                        </p>
+                        <p class="card-description">
+                            Leading community service projects focused on education, health, and environmental sustainability in the Harare region.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Education</span>
+                            <span class="badge" style="background: var(--secondary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Health</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showClubDetails('harare')">View Details</button>
+                    </article>
+                    
+                    <!-- Club Card 2 -->
+                    <article class="card fade-in-up club-card">
+                        <div style="height: 150px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            <span>IB</span>
+                        </div>
+                        <h3 class="card-title">Interact Club of Boston</h3>
+                        <p class="card-description">
+                            <strong>Location:</strong> Boston, USA<br>
+                            <strong>District:</strong> 7930<br>
+                            <strong>Members:</strong> 62
+                        </p>
+                        <p class="card-description">
+                            Empowering youth through technology education, mentorship programs, and innovative community service initiatives.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Technology</span>
+                            <span class="badge" style="background: var(--accent-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Mentorship</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showClubDetails('boston')">View Details</button>
+                    </article>
+                    
+                    <!-- Club Card 3 -->
+                    <article class="card fade-in-up club-card">
+                        <div style="height: 150px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            <span>IT</span>
+                        </div>
+                        <h3 class="card-title">Interact Club of Tokyo</h3>
+                        <p class="card-description">
+                            <strong>Location:</strong> Tokyo, Japan<br>
+                            <strong>District:</strong> 2750<br>
+                            <strong>Members:</strong> 38
+                        </p>
+                        <p class="card-description">
+                            Bridging cultures through international exchange programs, disaster relief efforts, and cultural preservation projects.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Culture</span>
+                            <span class="badge" style="background: var(--secondary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Exchange</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showClubDetails('tokyo')">View Details</button>
+                    </article>
+                    
+                    <!-- Club Card 4 -->
+                    <article class="card fade-in-up club-card">
+                        <div style="height: 150px; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            <span>IM</span>
+                        </div>
+                        <h3 class="card-title">Interact Club of Mumbai</h3>
+                        <p class="card-description">
+                            <strong>Location:</strong> Mumbai, India<br>
+                            <strong>District:</strong> 3141<br>
+                            <strong>Members:</strong> 55
+                        </p>
+                        <p class="card-description">
+                            Transforming communities through education initiatives, health camps, and sustainable development projects.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Education</span>
+                            <span class="badge" style="background: var(--accent-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Health</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showClubDetails('mumbai')">View Details</button>
+                    </article>
+                    
+                    <!-- Club Card 5 -->
+                    <article class="card fade-in-up club-card">
+                        <div style="height: 150px; background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: var(--text-dark); font-size: 2rem;">
+                            <span>IS</span>
+                        </div>
+                        <h3 class="card-title">Interact Club of Sydney</h3>
+                        <p class="card-description">
+                            <strong>Location:</strong> Sydney, Australia<br>
+                            <strong>District:</strong> 9675<br>
+                            <strong>Members:</strong> 41
+                        </p>
+                        <p class="card-description">
+                            Leading environmental conservation efforts, youth mental health programs, and indigenous community partnerships.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Environment</span>
+                            <span class="badge" style="background: var(--secondary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Health</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showClubDetails('sydney')">View Details</button>
+                    </article>
+                    
+                    <!-- Club Card 6 -->
+                    <article class="card fade-in-up club-card">
+                        <div style="height: 150px; background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: var(--text-dark); font-size: 2rem;">
+                            <span>IL</span>
+                        </div>
+                        <h3 class="card-title">Interact Club of London</h3>
+                        <p class="card-description">
+                            <strong>Location:</strong> London, UK<br>
+                            <strong>District:</strong> 1130<br>
+                            <strong>Members:</strong> 48
+                        </p>
+                        <p class="card-description">
+                            Championing youth empowerment, homelessness support, and multicultural understanding through innovative service projects.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Youth</span>
+                            <span class="badge" style="background: var(--accent-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Social</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showClubDetails('london')">View Details</button>
+                    </article>
+                </div>
+                
+                <!-- Load More Button -->
+                <div class="text-center fade-in-up" style="margin-top: 3rem;">
+                    <button class="btn btn-primary" onclick="loadMoreClubs()">Load More Clubs</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="section section-light" aria-labelledby="global-map">
+            <div class="container">
+                <h2 id="global-map" class="text-center fade-in-up">Global Interact Network</h2>
+                <p class="text-center fade-in-up" style="max-width: 600px; margin: 0 auto 3rem;">
+                    Explore our interactive map showing Interact clubs around the world. Click on any marker to learn more about that club.
+                </p>
+                
+                <div class="card fade-in-up" style="height: 400px; background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--text-dark);">
+                    <div class="text-center">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;"> world </div>
+                        <h3>Interactive World Map</h3>
+                        <p>Interactive map showing all Interact clubs worldwide</p>
+                        <p style="color: var(--text-light); margin-top: 1rem;">
+                            Map integration coming soon! For now, use our search feature above to find clubs in your area.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="section section-dark" aria-labelledby="no-club-found">
+            <div class="container">
+                <div class="text-center fade-in-up">
+                    <h2 id="no-club-found">Can't Find a Club Near You?</h2>
+                    <p style="max-width: 600px; margin: 0 auto 2rem;">
+                        Don't worry if there isn't an Interact club in your area yet. You can be the one to start it! 
+                        We'll help you every step of the way.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="/add-clubs/index.html" class="btn btn-primary">Start a Club</a>
+                        <a href="/resources/index.html" class="btn btn-secondary">Get Resources</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Interact Global Hub</h3>
+                    <p>Connecting youth leaders worldwide through service, leadership, and global understanding.</p>
+                    <p>© 2025 Interact Global Hub · Service Above Self</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="/about/index.html">About Interact</a></li>
+                        <li><a href="/find-a-club/index.html">Find a Club</a></li>
+                        <li><a href="/projects/index.html">Projects</a></li>
+                        <li><a href="/resources/index.html">Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Get Involved</h3>
+                    <ul class="footer-links">
+                        <li><a href="/add-clubs/index.html">Add Your Club</a></li>
+                        <li><a href="/projects/index.html">Submit Project</a></li>
+                        <li><a href="/resources/index.html">Share Resources</a></li>
+                        <li><a href="/programmer/sammychings.html">Contact Developer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://www.rotary.org/en/get-involved/interact-clubs" target="_blank" rel="noopener">Rotary International</a></li>
+                        <li><a href="https://www.facebook.com/RotaryInternational/" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a href="https://twitter.com/Rotary" target="_blank" rel="noopener">Twitter</a></li>
+                        <li><a href="https://www.instagram.com/rotaryinternational/" target="_blank" rel="noopener">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Interact Global Hub. All rights reserved. | <a href="/privacy.html" style="color: inherit;">Privacy Policy</a> | <a href="/terms.html" style="color: inherit;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/assets/js/script.js"></script>
+    
+    <!-- Club Search Functionality -->
+    <script>
+        // Club search functionality
+        document.getElementById('club-search-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            searchClubs();
+        });
+
+        function searchClubs() {
+            const country = document.getElementById('search-country').value;
+            const city = document.getElementById('search-city').value.toLowerCase();
+            const district = document.getElementById('search-district').value.toLowerCase();
+            
+            const clubCards = document.querySelectorAll('.club-card');
+            let resultsFound = false;
+            
+            clubCards.forEach(card => {
+                const title = card.querySelector('.card-title').textContent.toLowerCase();
+                const description = card.querySelector('.card-description').textContent.toLowerCase();
+                
+                const matchesCountry = !country || description.includes(country);
+                const matchesCity = !city || description.includes(city);
+                const matchesDistrict = !district || description.includes(district);
+                
+                if (matchesCountry && matchesCity && matchesDistrict) {
+                    card.style.display = 'block';
+                    resultsFound = true;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+            
+            if (!resultsFound) {
+                showNotification('No clubs found matching your search criteria. Try different filters or start a new club in your area!', 'info');
+            } else {
+                showNotification('Clubs found! Scroll down to see results.', 'success');
+            }
+        }
+
+        function resetSearch() {
+            document.getElementById('club-search-form').reset();
+            const clubCards = document.querySelectorAll('.club-card');
+            clubCards.forEach(card => {
+                card.style.display = 'block';
+            });
+        }
+
+        function showClubDetails(clubId) {
+            // Club details data
+            const clubDetails = {
+                harare: {
+                    name: 'Interact Club of Harare',
+                    description: 'A vibrant club dedicated to community service and youth development in Zimbabwe\'s capital city.',
+                    projects: ['School Supply Drive', 'Health Awareness Campaign', 'Environmental Cleanup'],
+                    contact: 'interact.harare@email.com',
+                    meetings: 'Every Saturday, 10:00 AM'
+                },
+                boston: {
+                    name: 'Interact Club of Boston',
+                    description: 'Leading technology education and mentorship programs for youth in the Boston area.',
+                    projects: ['Code for Kids', 'Tech Mentorship', 'Digital Literacy'],
+                    contact: 'interact.boston@email.com',
+                    meetings: 'Every Wednesday, 6:00 PM'
+                },
+                tokyo: {
+                    name: 'Interact Club of Tokyo',
+                    description: 'Bridging cultures through international exchange and cultural preservation projects.',
+                    projects: ['Cultural Exchange Program', 'Disaster Relief', 'Heritage Preservation'],
+                    contact: 'interact.tokyo@email.com',
+                    meetings: 'Every Friday, 4:00 PM'
+                },
+                mumbai: {
+                    name: 'Interact Club of Mumbai',
+                    description: 'Transforming communities through education, health initiatives, and sustainable development.',
+                    projects: ['Education for All', 'Health Camps', 'Clean Water Project'],
+                    contact: 'interact.mumbai@email.com',
+                    meetings: 'Every Sunday, 11:00 AM'
+                },
+                sydney: {
+                    name: 'Interact Club of Sydney',
+                    description: 'Championing environmental conservation and youth mental health programs.',
+                    projects: ['Beach Cleanup', 'Youth Mental Health', 'Indigenous Partnerships'],
+                    contact: 'interact.sydney@email.com',
+                    meetings: 'Every Tuesday, 5:30 PM'
+                },
+                london: {
+                    name: 'Interact Club of London',
+                    description: 'Empowering youth and supporting homelessness initiatives in the London community.',
+                    projects: ['Youth Empowerment', 'Homelessness Support', 'Multicultural Events'],
+                    contact: 'interact.london@email.com',
+                    meetings: 'Every Thursday, 6:30 PM'
+                }
+            };
+
+            const club = clubDetails[clubId];
+            if (club) {
+                const modal = document.createElement('div');
+                modal.style.cssText = `
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    background: rgba(0,0,0,0.8);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 10000;
+                    padding: 2rem;
+                `;
+                
+                modal.innerHTML = `
+                    <div style="background: white; border-radius: 12px; padding: 2rem; max-width: 500px; width: 100%; max-height: 80vh; overflow-y: auto;">
+                        <h2 style="margin-bottom: 1rem;">${club.name}</h2>
+                        <p style="color: var(--text-light); margin-bottom: 1.5rem;">${club.description}</p>
+                        
+                        <h3 style="margin-bottom: 0.5rem;">Current Projects:</h3>
+                        <ul style="margin-bottom: 1.5rem; color: var(--text-light);">
+                            ${club.projects.map(project => `<li>${project}</li>`).join('')}
+                        </ul>
+                        
+                        <div style="margin-bottom: 1rem;">
+                            <strong>Contact:</strong> ${club.contact}<br>
+                            <strong>Meetings:</strong> ${club.meetings}
+                        </div>
+                        
+                        <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+                            <button class="btn btn-primary" onclick="this.closest('div[style*=fixed]').remove()">Close</button>
+                            <button class="btn btn-outline">Contact Club</button>
+                        </div>
+                    </div>
+                `;
+                
+                document.body.appendChild(modal);
+                
+                // Close on outside click
+                modal.addEventListener('click', function(e) {
+                    if (e.target === modal) {
+                        modal.remove();
+                    }
+                });
+            }
+        }
+
+        function loadMoreClubs() {
+            showNotification('Loading more clubs... This feature is coming soon!', 'info');
+        }
+    </script>
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Find a Club",
+        "description": "Search our global directory of Interact clubs and connect with young leaders in your community.",
+        "url": "https://sammychings27.xyz/find-a-club/",
+        "mainEntity": {
+            "@type": "SearchAction",
+            "target": "https://sammychings27.xyz/find-a-club/?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+</body>
+</html>

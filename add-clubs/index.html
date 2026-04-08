@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Add your Interact club to our global directory. Join the worldwide network of youth service clubs and connect with Interactors everywhere.">
+    <meta name="keywords" content="add Interact club, register club, start Interact, club registration, youth service club">
+    <meta name="author" content="Interact Global Hub">
+    <title>Add Clubs - Interact Global Hub</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Add Clubs - Interact Global Hub">
+    <meta property="og:description" content="Add your Interact club to our global directory and join the worldwide network of youth service clubs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sammychings27.xyz/add-clubs/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/style.css" as="style">
+    <link rel="preload" href="/assets/js/script.js" as="script">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="/index.html" class="nav-logo" aria-label="Interact Global Hub Home">
+                <span>Interact Global Hub</span>
+            </a>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="/index.html" class="nav-link">Home</a></li>
+                <li><a href="/about/index.html" class="nav-link">About Interact</a></li>
+                <li><a href="/find-a-club/index.html" class="nav-link">Find a Club</a></li>
+                <li><a href="/projects/index.html" class="nav-link">Projects</a></li>
+                <li><a href="/resources/index.html" class="nav-link">Resources</a></li>
+                <li><a href="/add-clubs/index.html" class="nav-link active">Add Clubs</a></li>
+                <li><a href="/programmer/sammychings.html" class="nav-link">About Developer</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <div class="hero-content">
+            <h1>Add Your Club</h1>
+            <p class="hero-subtitle">Join our global directory and connect with Interact clubs around the world</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Registration Options Section -->
+        <section class="section section-light" aria-labelledby="registration-options">
+            <div class="container">
+                <div class="fade-in-up">
+                    <h2 id="registration-options" class="text-center">How Would You Like to Proceed?</h2>
+                    <p class="text-center" style="max-width: 600px; margin: 0 auto 3rem;">
+                        Choose the option that best describes your situation to get started with adding your club to our directory.
+                    </p>
+                </div>
+                
+                <div class="grid grid-2">
+                    <!-- Existing Club Registration -->
+                    <article class="card fade-in-up">
+                        <div class="card-icon"> add_circle </div>
+                        <h3 class="card-title">Register Existing Club</h3>
+                        <p class="card-description">
+                            Add your established Interact club to our global directory to increase visibility and connect with other clubs worldwide.
+                        </p>
+                        <ul style="color: var(--text-light); margin: 1rem 0;">
+                            <li>Reach potential new members</li>
+                            <li>Share your projects and achievements</li>
+                            <li>Connect with international partners</li>
+                            <li>Access global resources</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="showRegistrationForm('existing')" style="width: 100%;">Register Existing Club</button>
+                    </article>
+                    
+                    <!-- New Club Formation -->
+                    <article class="card fade-in-up">
+                        <div class="card-icon"> lightbulb </div>
+                        <h3 class="card-title">Start New Club</h3>
+                        <p class="card-description">
+                            Starting a new Interact club in your area? We'll guide you through the process and help you get established.
+                        </p>
+                        <ul style="color: var(--text-light); margin: 1rem 0;">
+                            <li>Step-by-step formation guide</li>
+                            <li>Required documentation templates</li>
+                            <li>Connection to sponsoring Rotary club</li>
+                            <li>Initial leadership training</li>
+                        </ul>
+                        <button class="btn btn-outline" onclick="showRegistrationForm('new')" style="width: 100%;">Start New Club</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Forms Section -->
+        <section class="section" aria-labelledby="registration-forms">
+            <div class="container">
+                <!-- Existing Club Registration Form -->
+                <div id="existing-club-form" class="registration-form" style="display: none;">
+                    <div class="card fade-in-up" style="max-width: 800px; margin: 0 auto;">
+                        <h2 class="card-title">Register Existing Interact Club</h2>
+                        <p class="card-description">
+                            Please fill out the form below to add your club to our global directory. All fields marked with * are required.
+                        </p>
+                        
+                        <form id="existing-club-registration">
+                            <div class="grid grid-2">
+                                <div class="form-group">
+                                    <label for="club-name" class="form-label">Club Name *</label>
+                                    <input type="text" id="club-name" class="form-input" required placeholder="e.g., Interact Club of Harare">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="charter-date" class="form-label">Charter Date *</label>
+                                    <input type="date" id="charter-date" class="form-input" required>
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-2">
+                                <div class="form-group">
+                                    <label for="club-country" class="form-label">Country *</label>
+                                    <select id="club-country" class="form-select" required>
+                                        <option value="">Select country</option>
+                                        <option value="usa">United States</option>
+                                        <option value="uk">United Kingdom</option>
+                                        <option value="canada">Canada</option>
+                                        <option value="australia">Australia</option>
+                                        <option value="india">India</option>
+                                        <option value="brazil">Brazil</option>
+                                        <option value="japan">Japan</option>
+                                        <option value="germany">Germany</option>
+                                        <option value="france">France</option>
+                                        <option value="south-africa">South Africa</option>
+                                        <option value="mexico">Mexico</option>
+                                        <option value="argentina">Argentina</option>
+                                        <option value="kenya">Kenya</option>
+                                        <option value="philippines">Philippines</option>
+                                        <option value="nigeria">Nigeria</option>
+                                        <option value="pakistan">Pakistan</option>
+                                        <option value="bangladesh">Bangladesh</option>
+                                        <option value="russia">Russia</option>
+                                        <option value="china">China</option>
+                                        <option value="zimbabwe">Zimbabwe</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="club-city" class="form-label">City/Region *</label>
+                                    <input type="text" id="club-city" class="form-input" required placeholder="e.g., Harare">
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-2">
+                                <div class="form-group">
+                                    <label for="rotary-district" class="form-label">Rotary District *</label>
+                                    <input type="text" id="rotary-district" class="form-input" required placeholder="e.g., District 9210">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="member-count" class="form-label">Number of Members *</label>
+                                    <input type="number" id="member-count" class="form-input" required min="5" placeholder="e.g., 25">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="sponsoring-rotary" class="form-label">Sponsoring Rotary Club *</label>
+                                <input type="text" id="sponsoring-rotary" class="form-input" required placeholder="e.g., Rotary Club of Harare">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="club-description" class="form-label">Club Description *</label>
+                                <textarea id="club-description" class="form-textarea" required rows="4" placeholder="Tell us about your club's mission, activities, and achievements..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="focus-areas" class="form-label">Main Focus Areas *</label>
+                                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.5rem;">
+                                    <label style="display: flex; align-items: center; padding: 0.5rem; background: var(--bg-light); border-radius: var(--border-radius);">
+                                        <input type="checkbox" name="focus-areas" value="education" style="margin-right: 0.5rem;">
+                                        Education
+                                    </label>
+                                    <label style="display: flex; align-items: center; padding: 0.5rem; background: var(--bg-light); border-radius: var(--border-radius);">
+                                        <input type="checkbox" name="focus-areas" value="health" style="margin-right: 0.5rem;">
+                                        Health
+                                    </label>
+                                    <label style="display: flex; align-items: center; padding: 0.5rem; background: var(--bg-light); border-radius: var(--border-radius);">
+                                        <input type="checkbox" name="focus-areas" value="environment" style="margin-right: 0.5rem;">
+                                        Environment
+                                    </label>
+                                    <label style="display: flex; align-items: center; padding: 0.5rem; background: var(--bg-light); border-radius: var(--border-radius);">
+                                        <input type="checkbox" name="focus-areas" value="community" style="margin-right: 0.5rem;">
+                                        Community
+                                    </label>
+                                    <label style="display: flex; align-items: center; padding: 0.5rem; background: var(--bg-light); border-radius: var(--border-radius);">
+                                        <input type="checkbox" name="focus-areas" value="international" style="margin-right: 0.5rem;">
+                                        International
+                                    </label>
+                                    <label style="display: flex; align-items: center; padding: 0.5rem; background: var(--bg-light); border-radius: var(--border-radius);">
+                                        <input type="checkbox" name="focus-areas" value="technology" style="margin-right: 0.5rem;">
+                                        Technology
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-2">
+                                <div class="form-group">
+                                    <label for="president-name" class="form-label">Club President Name *</label>
+                                    <input type="text" id="president-name" class="form-input" required placeholder="Full name">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="president-email" class="form-label">President Email *</label>
+                                    <input type="email" id="president-email" class="form-input" required placeholder="president@interactclub.org">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="club-website" class="form-label">Club Website/Social Media</label>
+                                <input type="url" id="club-website" class="form-input" placeholder="https://www.facebook.com/yourclub">
+                            </div>
+                            
+                            <div class="text-center" style="margin-top: 2rem;">
+                                <button type="submit" class="btn btn-primary">Submit Registration</button>
+                                <button type="button" class="btn btn-outline" onclick="hideAllForms()">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- New Club Formation Form -->
+                <div id="new-club-form" class="registration-form" style="display: none;">
+                    <div class="card fade-in-up" style="max-width: 800px; margin: 0 auto;">
+                        <h2 class="card-title">Start New Interact Club</h2>
+                        <p class="card-description">
+                            Interested in starting an Interact club in your area? Fill out this form and we'll guide you through the process.
+                        </p>
+                        
+                        <form id="new-club-registration">
+                            <div class="grid grid-2">
+                                <div class="form-group">
+                                    <label for="proposed-club-name" class="form-label">Proposed Club Name *</label>
+                                    <input type="text" id="proposed-club-name" class="form-input" required placeholder="e.g., Interact Club of Your City">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="school-institution" class="form-label">School/Institution *</label>
+                                    <input type="text" id="school-institution" class="form-input" required placeholder="e.g., Your High School">
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-2">
+                                <div class="form-group">
+                                    <label for="proposed-country" class="form-label">Country *</label>
+                                    <select id="proposed-country" class="form-select" required>
+                                        <option value="">Select country</option>
+                                        <option value="usa">United States</option>
+                                        <option value="uk">United Kingdom</option>
+                                        <option value="canada">Canada</option>
+                                        <option value="australia">Australia</option>
+                                        <option value="india">India</option>
+                                        <option value="brazil">Brazil</option>
+                                        <option value="japan">Japan</option>
+                                        <option value="germany">Germany</option>
+                                        <option value="france">France</option>
+                                        <option value="south-africa">South Africa</option>
+                                        <option value="mexico">Mexico</option>
+                                        <option value="argentina">Argentina</option>
+                                        <option value="kenya">Kenya</option>
+                                        <option value="philippines">Philippines</option>
+                                        <option value="nigeria">Nigeria</option>
+                                        <option value="pakistan">Pakistan</option>
+                                        <option value="bangladesh">Bangladesh</option>
+                                        <option value="russia">Russia</option>
+                                        <option value="china">China</option>
+                                        <option value="zimbabwe">Zimbabwe</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="proposed-city" class="form-label">City/Region *</label>
+                                    <input type="text" id="proposed-city" class="form-input" required placeholder="e.g., Your City">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="organizer-name" class="form-label">Your Name *</label>
+                                <input type="text" id="organizer-name" class="form-input" required placeholder="Full name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="organizer-email" class="form-label">Your Email *</label>
+                                <input type="email" id="organizer-email" class="form-input" required placeholder="your.email@example.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="organizer-role" class="form-label">Your Role *</label>
+                                <select id="organizer-role" class="form-select" required>
+                                    <option value="">Select your role</option>
+                                    <option value="student">Student (12-18 years)</option>
+                                    <option value="teacher">Teacher/Faculty Advisor</option>
+                                    <option value="rotarian">Rotarian</option>
+                                    <option value="parent">Parent</option>
+                                    <option value="community">Community Member</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="potential-members" class="form-label">Estimated Number of Potential Members *</label>
+                                <input type="number" id="potential-members" class="form-input" required min="5" placeholder="e.g., 15">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="motivation" class="form-label">Why do you want to start an Interact club? *</label>
+                                <textarea id="motivation" class="form-textarea" required rows="4" placeholder="Tell us about your motivation and what you hope to achieve..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="project-ideas" class="form-label">Proposed Project Ideas</label>
+                                <textarea id="project-ideas" class="form-textarea" rows="3" placeholder="Share any initial project ideas you have in mind..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="rotary-contact" class="form-label">Have you contacted a local Rotary club?</label>
+                                <select id="rotary-contact" class="form-select">
+                                    <option value="yes">Yes, we have a sponsoring Rotary club</option>
+                                    <option value="no">No, we need help finding one</option>
+                                    <option value="in-progress">Currently in contact</option>
+                                </select>
+                            </div>
+                            
+                            <div class="text-center" style="margin-top: 2rem;">
+                                <button type="submit" class="btn btn-primary">Submit Application</button>
+                                <button type="button" class="btn btn-outline" onclick="hideAllForms()">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="section section-light" aria-labelledby="club-benefits">
+            <div class="container">
+                <h2 id="club-benefits" class="text-center fade-in-up">Benefits of Joining Our Directory</h2>
+                <p class="text-center fade-in-up" style="max-width: 600px; margin: 0 auto 3rem;">
+                    Discover how being part of the Interact Global Hub can help your club grow and make a bigger impact.
+                </p>
+                
+                <div class="grid grid-3">
+                    <article class="card fade-in-up">
+                        <div class="card-icon"> visibility </div>
+                        <h3 class="card-title">Increased Visibility</h3>
+                        <p class="card-description">
+                            Reach potential new members, partners, and sponsors who are looking to connect with Interact clubs in your area.
+                        </p>
+                    </article>
+                    
+                    <article class="card fade-in-up">
+                        <div class="card-icon"> handshake </div>
+                        <h3 class="card-title">Global Connections</h3>
+                        <p class="card-description">
+                            Connect with Interact clubs worldwide for international projects, cultural exchanges, and friendship opportunities.
+                        </p>
+                    </article>
+                    
+                    <article class="card fade-in-up">
+                        <div class="card-icon"> resources </div>
+                        <h3 class="card-title">Resource Access</h3>
+                        <p class="card-description">
+                            Get access to exclusive resources, templates, and guides to help your club operate more effectively.
+                        </p>
+                    </article>
+                    
+                    <article class="card fade-in-up">
+                        <div class="card-icon"> trending_up </div>
+                        <h3 class="card-title">Growth Opportunities</h3>
+                        <p class="card-description">
+                            Learn from successful clubs, discover best practices, and find inspiration for new projects and initiatives.
+                        </p>
+                    </article>
+                    
+                    <article class="card fade-in-up">
+                        <div class="card-icon"> celebration </div>
+                        <h3 class="card-title">Recognition</h3>
+                        <p class="card-description">
+                            Share your achievements and get recognized for your club's outstanding service and leadership contributions.
+                        </p>
+                    </article>
+                    
+                    <article class="card fade-in-up">
+                        <div class="card-icon"> support </div>
+                        <h3 class="card-title">Community Support</h3>
+                        <p class="card-description">
+                            Join a supportive community of Interact leaders who can offer advice, mentorship, and encouragement.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Requirements Section -->
+        <section class="section section-dark" aria-labelledby="club-requirements">
+            <div class="container">
+                <h2 id="club-requirements" class="text-center fade-in-up">Interact Club Requirements</h2>
+                <p class="text-center fade-in-up" style="max-width: 600px; margin: 0 auto 3rem;">
+                    Make sure your club meets these basic requirements before registering with our directory.
+                </p>
+                
+                <div class="grid grid-2">
+                    <div class="stat-item fade-in-up">
+                        <h3 style="color: var(--accent-color); margin-bottom: 1rem;">Basic Requirements</h3>
+                        <ul style="list-style: none; padding: 0; color: rgba(255,255,255,0.9);">
+                            <li style="margin-bottom: 0.75rem;">Minimum 15 members (ages 12-18)</li>
+                            <li style="margin-bottom: 0.75rem;">Sponsored by a Rotary club</li>
+                            <li style="margin-bottom: 0.75rem;">Faculty advisor required</li>
+                            <li style="margin-bottom: 0.75rem;">Regular meetings (at least monthly)</li>
+                            <li style="margin-bottom: 0.75rem;">Club constitution and bylaws</li>
+                            <li>Annual dues collection system</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="stat-item fade-in-up">
+                        <h3 style="color: var(--accent-color); margin-bottom: 1rem;">Activity Requirements</h3>
+                        <ul style="list-style: none; padding: 0; color: rgba(255,255,255,0.9);">
+                            <li style="margin-bottom: 0.75rem;">At least 2 service projects annually</li>
+                            <li style="margin-bottom: 0.75rem;">One community-focused project</li>
+                            <li style="margin-bottom: 0.75rem;">One international understanding project</li>
+                            <li style="margin-bottom: 0.75rem;">Leadership development activities</li>
+                            <li style="margin-bottom: 0.75rem;">Fellowship and social events</li>
+                            <li>Annual report to sponsoring Rotary club</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Interact Global Hub</h3>
+                    <p>Connecting youth leaders worldwide through service, leadership, and global understanding.</p>
+                    <p>© 2025 Interact Global Hub · Service Above Self</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="/about/index.html">About Interact</a></li>
+                        <li><a href="/find-a-club/index.html">Find a Club</a></li>
+                        <li><a href="/projects/index.html">Projects</a></li>
+                        <li><a href="/resources/index.html">Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Get Involved</h3>
+                    <ul class="footer-links">
+                        <li><a href="/add-clubs/index.html">Add Your Club</a></li>
+                        <li><a href="/projects/index.html">Submit Project</a></li>
+                        <li><a href="/resources/index.html">Share Resources</a></li>
+                        <li><a href="/programmer/sammychings.html">Contact Developer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://www.rotary.org/en/get-involved/interact-clubs" target="_blank" rel="noopener">Rotary International</a></li>
+                        <li><a href="https://www.facebook.com/RotaryInternational/" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a href="https://twitter.com/Rotary" target="_blank" rel="noopener">Twitter</a></li>
+                        <li><a href="https://www.instagram.com/rotaryinternational/" target="_blank" rel="noopener">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Interact Global Hub. All rights reserved. | <a href="/privacy.html" style="color: inherit;">Privacy Policy</a> | <a href="/terms.html" style="color: inherit;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/assets/js/script.js"></script>
+    
+    <!-- Club Registration Functionality -->
+    <script>
+        // Show registration forms
+        function showRegistrationForm(type) {
+            // Hide all forms first
+            hideAllForms();
+            
+            // Show selected form
+            if (type === 'existing') {
+                document.getElementById('existing-club-form').style.display = 'block';
+                // Scroll to form
+                document.getElementById('existing-club-form').scrollIntoView({ behavior: 'smooth' });
+            } else if (type === 'new') {
+                document.getElementById('new-club-form').style.display = 'block';
+                // Scroll to form
+                document.getElementById('new-club-form').scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function hideAllForms() {
+            document.querySelectorAll('.registration-form').forEach(form => {
+                form.style.display = 'none';
+            });
+        }
+
+        // Handle existing club registration
+        document.getElementById('existing-club-registration').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validate form
+            const requiredFields = this.querySelectorAll('[required]');
+            let isValid = true;
+            
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    isValid = false;
+                    field.style.borderColor = 'var(--secondary-color)';
+                } else {
+                    field.style.borderColor = '';
+                }
+            });
+            
+            // Check if at least one focus area is selected
+            const focusAreas = document.querySelectorAll('input[name="focus-areas"]:checked');
+            if (focusAreas.length === 0) {
+                isValid = false;
+                showNotification('Please select at least one focus area.', 'error');
+                return;
+            }
+            
+            if (isValid) {
+                // Collect form data
+                const formData = {
+                    clubName: document.getElementById('club-name').value,
+                    charterDate: document.getElementById('charter-date').value,
+                    country: document.getElementById('club-country').value,
+                    city: document.getElementById('club-city').value,
+                    district: document.getElementById('rotary-district').value,
+                    memberCount: document.getElementById('member-count').value,
+                    sponsoringRotary: document.getElementById('sponsoring-rotary').value,
+                    description: document.getElementById('club-description').value,
+                    focusAreas: Array.from(focusAreas).map(cb => cb.value),
+                    presidentName: document.getElementById('president-name').value,
+                    presidentEmail: document.getElementById('president-email').value,
+                    website: document.getElementById('club-website').value
+                };
+                
+                // Show success message
+                showNotification('Club registration submitted successfully! We will review your information and add your club to the directory within 3-5 business days.', 'success');
+                
+                // Reset form
+                this.reset();
+                
+                // Hide form after delay
+                setTimeout(() => {
+                    hideAllForms();
+                }, 2000);
+            } else {
+                showNotification('Please fill in all required fields.', 'error');
+            }
+        });
+
+        // Handle new club registration
+        document.getElementById('new-club-registration').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validate form
+            const requiredFields = this.querySelectorAll('[required]');
+            let isValid = true;
+            
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    isValid = false;
+                    field.style.borderColor = 'var(--secondary-color)';
+                } else {
+                    field.style.borderColor = '';
+                }
+            });
+            
+            if (isValid) {
+                // Collect form data
+                const formData = {
+                    proposedClubName: document.getElementById('proposed-club-name').value,
+                    schoolInstitution: document.getElementById('school-institution').value,
+                    country: document.getElementById('proposed-country').value,
+                    city: document.getElementById('proposed-city').value,
+                    organizerName: document.getElementById('organizer-name').value,
+                    organizerEmail: document.getElementById('organizer-email').value,
+                    organizerRole: document.getElementById('organizer-role').value,
+                    potentialMembers: document.getElementById('potential-members').value,
+                    motivation: document.getElementById('motivation').value,
+                    projectIdeas: document.getElementById('project-ideas').value,
+                    rotaryContact: document.getElementById('rotary-contact').value
+                };
+                
+                // Show success message
+                showNotification('New club application submitted! We will contact you within 48 hours with next steps and resources to help you start your Interact club.', 'success');
+                
+                // Reset form
+                this.reset();
+                
+                // Hide form after delay
+                setTimeout(() => {
+                    hideAllForms();
+                }, 2000);
+            } else {
+                showNotification('Please fill in all required fields.', 'error');
+            }
+        });
+
+        // Add input event listeners to clear error styling
+        document.querySelectorAll('.form-input, .form-select, .form-textarea').forEach(field => {
+            field.addEventListener('input', function() {
+                this.style.borderColor = '';
+            });
+        });
+    </script>
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Add Clubs",
+        "description": "Add your Interact club to our global directory and join the worldwide network of youth service clubs.",
+        "url": "https://sammychings27.xyz/add-clubs/",
+        "mainEntity": {
+            "@type": "Organization",
+            "name": "Interact Global Hub",
+            "description": "Global directory for Interact clubs"
+        }
+    }
+    </script>
+</body>
+</html>

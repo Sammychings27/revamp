@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore inspiring service projects from Interact clubs worldwide. Discover community initiatives making a real difference.">
+    <meta name="keywords" content="Interact projects, service projects, community service, youth leadership, volunteer projects">
+    <meta name="author" content="Interact Global Hub">
+    <title>Projects - Interact Global Hub</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Projects - Interact Global Hub">
+    <meta property="og:description" content="Explore inspiring service projects from Interact clubs worldwide making a real difference in their communities.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sammychings27.xyz/projects/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/style.css" as="style">
+    <link rel="preload" href="/assets/js/script.js" as="script">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="/index.html" class="nav-logo" aria-label="Interact Global Hub Home">
+                <span>Interact Global Hub</span>
+            </a>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="/index.html" class="nav-link">Home</a></li>
+                <li><a href="/about/index.html" class="nav-link">About Interact</a></li>
+                <li><a href="/find-a-club/index.html" class="nav-link">Find a Club</a></li>
+                <li><a href="/projects/index.html" class="nav-link active">Projects</a></li>
+                <li><a href="/resources/index.html" class="nav-link">Resources</a></li>
+                <li><a href="/add-clubs/index.html" class="nav-link">Add Clubs</a></li>
+                <li><a href="/programmer/sammychings.html" class="nav-link">About Developer</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <div class="hero-content">
+            <h1>Interact Projects</h1>
+            <p class="hero-subtitle">Discover inspiring service projects making a real difference in communities worldwide</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Project Categories Section -->
+        <section class="section section-light" aria-labelledby="project-categories">
+            <div class="container">
+                <div class="fade-in-up">
+                    <h2 id="project-categories" class="text-center">Project Categories</h2>
+                    <p class="text-center" style="max-width: 600px; margin: 0 auto 3rem;">
+                        Explore projects by category and find inspiration for your own service initiatives.
+                    </p>
+                </div>
+                
+                <div class="grid grid-4">
+                    <button class="card fade-in-up category-btn" onclick="filterProjects('all')" data-category="all">
+                        <div class="card-icon"> all </div>
+                        <h3 class="card-title">All Projects</h3>
+                        <p class="card-description">View all inspiring projects</p>
+                    </button>
+                    
+                    <button class="card fade-in-up category-btn" onclick="filterProjects('education')" data-category="education">
+                        <div class="card-icon"> education </div>
+                        <h3 class="card-title">Education</h3>
+                        <p class="card-description">Literacy and learning initiatives</p>
+                    </button>
+                    
+                    <button class="card fade-in-up category-btn" onclick="filterProjects('health')" data-category="health">
+                        <div class="card-icon"> health </div>
+                        <h3 class="card-title">Health</h3>
+                        <p class="card-description">Wellness and medical support</p>
+                    </button>
+                    
+                    <button class="card fade-in-up category-btn" onclick="filterProjects('environment')" data-category="environment">
+                        <div class="card-icon"> nature </div>
+                        <h3 class="card-title">Environment</h3>
+                        <p class="card-description">Conservation and sustainability</p>
+                    </button>
+                    
+                    <button class="card fade-in-up category-btn" onclick="filterProjects('community')" data-category="community">
+                        <div class="card-icon"> community </div>
+                        <h3 class="card-title">Community</h3>
+                        <p class="card-description">Local development and support</p>
+                    </button>
+                    
+                    <button class="card fade-in-up category-btn" onclick="filterProjects('international')" data-category="international">
+                        <div class="card-icon"> global </div>
+                        <h3 class="card-title">International</h3>
+                        <p class="card-description">Global understanding and exchange</p>
+                    </button>
+                    
+                    <button class="card fade-in-up category-btn" onclick="filterProjects('technology')" data-category="technology">
+                        <div class="card-icon"> tech </div>
+                        <h3 class="card-title">Technology</h3>
+                        <p class="card-description">Digital innovation and access</p>
+                    </button>
+                    
+                    <button class="card fade-in-up category-btn" onclick="filterProjects('culture')" data-category="culture">
+                        <div class="card-icon"> culture </div>
+                        <h3 class="card-title">Culture & Arts</h3>
+                        <p class="card-description">Cultural preservation and arts</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section class="section" aria-labelledby="featured-projects">
+            <div class="container">
+                <h2 id="featured-projects" class="text-center fade-in-up">Featured Projects</h2>
+                <p class="text-center fade-in-up" style="max-width: 600px; margin: 0 auto 3rem;">
+                    Outstanding projects from Interact clubs around the world showcasing innovation and impact.
+                </p>
+                
+                <div class="grid grid-3" id="projects-grid">
+                    <!-- Project 1: Clean Water Initiative -->
+                    <article class="card fade-in-up project-item" data-category="health,environment,community">
+                        <div style="height: 200px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <span>water_drop</span>
+                        </div>
+                        <h3 class="card-title">Clean Water Initiative</h3>
+                        <p class="card-description">
+                            <strong>Club:</strong> Interact Club of Nairobi<br>
+                            <strong>Location:</strong> Kenya<br>
+                            <strong>Impact:</strong> 5,000+ people served
+                        </p>
+                        <p class="card-description">
+                            Installing water filtration systems in rural communities and providing education on water conservation and hygiene practices.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Health</span>
+                            <span class="badge" style="background: var(--secondary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Environment</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showProjectDetails('clean-water')">Learn More</button>
+                    </article>
+                    
+                    <!-- Project 2: Digital Literacy Program -->
+                    <article class="card fade-in-up project-item" data-category="education,technology,community">
+                        <div style="height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <span>computer</span>
+                        </div>
+                        <h3 class="card-title">Digital Literacy Program</h3>
+                        <p class="card-description">
+                            <strong>Club:</strong> Interact Club of San Francisco<br>
+                            <strong>Location:</strong> USA<br>
+                            <strong>Impact:</strong> 300+ youth trained
+                        </p>
+                        <p class="card-description">
+                            Teaching essential digital skills to underprivileged youth through weekend workshops and mentorship programs.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Education</span>
+                            <span class="badge" style="background: var(--accent-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Technology</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showProjectDetails('digital-literacy')">Learn More</button>
+                    </article>
+                    
+                    <!-- Project 3: Youth Mental Health Campaign -->
+                    <article class="card fade-in-up project-item" data-category="health,community,culture">
+                        <div style="height: 200px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <span>favorite</span>
+                        </div>
+                        <h3 class="card-title">Youth Mental Health Campaign</h3>
+                        <p class="card-description">
+                            <strong>Club:</strong> Interact Club of Melbourne<br>
+                            <strong>Location:</strong> Australia<br>
+                            <strong>Impact:</strong> 10,000+ students reached
+                        </p>
+                        <p class="card-description">
+                            Raising awareness about mental health in schools and providing resources for students seeking support and guidance.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Health</span>
+                            <span class="badge" style="background: var(--secondary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Community</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showProjectDetails('mental-health')">Learn More</button>
+                    </article>
+                    
+                    <!-- Project 4: Cultural Exchange Festival -->
+                    <article class="card fade-in-up project-item" data-category="culture,international,community">
+                        <div style="height: 200px; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <span>diversity_3</span>
+                        </div>
+                        <h3 class="card-title">Cultural Exchange Festival</h3>
+                        <p class="card-description">
+                            <strong>Club:</strong> Interact Club of Toronto<br>
+                            <strong>Location:</strong> Canada<br>
+                            <strong>Impact:</strong> 2,000+ attendees
+                        </p>
+                        <p class="card-description">
+                            Annual festival celebrating cultural diversity through food, music, dance, and art from around the world.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Culture</span>
+                            <span class="badge" style="background: var(--accent-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">International</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showProjectDetails('cultural-festival')">Learn More</button>
+                    </article>
+                    
+                    <!-- Project 5: Urban Garden Project -->
+                    <article class="card fade-in-up project-item" data-category="environment,community,education">
+                        <div style="height: 200px; background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: var(--text-dark); font-size: 3rem;">
+                            <span>eco</span>
+                        </div>
+                        <h3 class="card-title">Urban Garden Project</h3>
+                        <p class="card-description">
+                            <strong>Club:</strong> Interact Club of Berlin<br>
+                            <strong>Location:</strong> Germany<br>
+                            <strong>Impact:</strong> 15 community gardens
+                        </p>
+                        <p class="card-description">
+                            Creating sustainable urban gardens in underserved neighborhoods to provide fresh produce and environmental education.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Environment</span>
+                            <span class="badge" style="background: var(--secondary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Community</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showProjectDetails('urban-garden')">Learn More</button>
+                    </article>
+                    
+                    <!-- Project 6: Literacy Tutoring Program -->
+                    <article class="card fade-in-up project-item" data-category="education,community">
+                        <div style="height: 200px; background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: var(--text-dark); font-size: 3rem;">
+                            <span>menu_book</span>
+                        </div>
+                        <h3 class="card-title">Literacy Tutoring Program</h3>
+                        <p class="card-description">
+                            <strong>Club:</strong> Interact Club of Mumbai<br>
+                            <strong>Location:</strong> India<br>
+                            <strong>Impact:</strong> 500+ children tutored
+                        </p>
+                        <p class="card-description">
+                            Providing free tutoring and reading programs for underprivileged children to improve literacy rates in local communities.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Education</span>
+                            <span class="badge" style="background: var(--accent-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Community</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="showProjectDetails('literacy')">Learn More</button>
+                    </article>
+                </div>
+                
+                <!-- Load More Button -->
+                <div class="text-center fade-in-up" style="margin-top: 3rem;">
+                    <button class="btn btn-primary" onclick="loadMoreProjects()">Load More Projects</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Stats Section -->
+        <section class="section section-dark" aria-labelledby="project-impact">
+            <div class="container">
+                <h2 id="project-impact" class="text-center fade-in-up">Project Impact</h2>
+                <p class="text-center fade-in-up" style="max-width: 600px; margin: 0 auto 3rem;">
+                    See the collective impact of Interact projects around the world.
+                </p>
+                
+                <div class="stats fade-in-up">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="50000">50,000+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="10000000">10M+</div>
+                        <div class="stat-label">Lives Impacted</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="5000000">5M+</div>
+                        <div class="stat-label">Service Hours</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="159">159</div>
+                        <div class="stat-label">Countries Reached</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Submit Project Section -->
+        <section class="section section-light" aria-labelledby="submit-project">
+            <div class="container">
+                <div class="text-center fade-in-up">
+                    <h2 id="submit-project">Share Your Project</h2>
+                    <p style="max-width: 600px; margin: 0 auto 2rem;">
+                        Have an inspiring project to share? Submit it to our global directory and inspire other Interactors around the world.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="/add-clubs/index.html" class="btn btn-primary">Submit Project</a>
+                        <a href="/resources/index.html" class="btn btn-outline">Get Resources</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Interact Global Hub</h3>
+                    <p>Connecting youth leaders worldwide through service, leadership, and global understanding.</p>
+                    <p>© 2025 Interact Global Hub · Service Above Self</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="/about/index.html">About Interact</a></li>
+                        <li><a href="/find-a-club/index.html">Find a Club</a></li>
+                        <li><a href="/projects/index.html">Projects</a></li>
+                        <li><a href="/resources/index.html">Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Get Involved</h3>
+                    <ul class="footer-links">
+                        <li><a href="/add-clubs/index.html">Add Your Club</a></li>
+                        <li><a href="/projects/index.html">Submit Project</a></li>
+                        <li><a href="/resources/index.html">Share Resources</a></li>
+                        <li><a href="/programmer/sammychings.html">Contact Developer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://www.rotary.org/en/get-involved/interact-clubs" target="_blank" rel="noopener">Rotary International</a></li>
+                        <li><a href="https://www.facebook.com/RotaryInternational/" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a href="https://twitter.com/Rotary" target="_blank" rel="noopener">Twitter</a></li>
+                        <li><a href="https://www.instagram.com/rotaryinternational/" target="_blank" rel="noopener">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Interact Global Hub. All rights reserved. | <a href="/privacy.html" style="color: inherit;">Privacy Policy</a> | <a href="/terms.html" style="color: inherit;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/assets/js/script.js"></script>
+    
+    <!-- Project Filtering and Details Functionality -->
+    <script>
+        // Project filtering functionality
+        function filterProjects(category) {
+            const projectItems = document.querySelectorAll('.project-item');
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            
+            // Update active button state
+            categoryBtns.forEach(btn => {
+                if (btn.dataset.category === category) {
+                    btn.style.border = '2px solid var(--primary-color)';
+                    btn.style.transform = 'scale(1.05)';
+                } else {
+                    btn.style.border = '';
+                    btn.style.transform = '';
+                }
+            });
+            
+            // Filter projects
+            projectItems.forEach(item => {
+                if (category === 'all' || item.dataset.category.includes(category)) {
+                    item.style.display = 'block';
+                    item.classList.add('fade-in-up');
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+            
+            // Show notification
+            const categoryName = category === 'all' ? 'all projects' : category + ' projects';
+            showNotification(`Showing ${categoryName}`, 'info');
+        }
+
+        // Project details functionality
+        function showProjectDetails(projectId) {
+            // Project details data
+            const projectDetails = {
+                'clean-water': {
+                    name: 'Clean Water Initiative',
+                    club: 'Interact Club of Nairobi',
+                    description: 'A comprehensive project addressing water scarcity in rural Kenyan communities through sustainable solutions.',
+                    objectives: [
+                        'Install 50 water filtration systems in rural communities',
+                        'Educate 5,000+ community members on water conservation',
+                        'Train 100 local youth as water maintenance technicians',
+                        'Reduce waterborne diseases by 40% in target areas'
+                    ],
+                    achievements: [
+                        'Successfully installed 45 filtration systems',
+                        'Reached 5,200+ people with clean water access',
+                        'Trained 85 youth technicians',
+                        'Partnered with 3 local health clinics'
+                    ],
+                    timeline: 'January 2024 - December 2024',
+                    contact: 'interact.nairobi@email.com',
+                    website: 'www.interactnairobi.org/water'
+                },
+                'digital-literacy': {
+                    name: 'Digital Literacy Program',
+                    club: 'Interact Club of San Francisco',
+                    description: 'Bridging the digital divide by teaching essential computer skills to underprivileged youth.',
+                    objectives: [
+                        'Provide free weekend workshops for 300+ youth',
+                        'Develop curriculum in 5 languages',
+                        'Create mentorship partnerships with tech companies',
+                        'Distribute 100 refurbished laptops'
+                    ],
+                    achievements: [
+                        'Trained 320 youth in digital skills',
+                        'Graduated 85 advanced students',
+                        'Secured partnerships with 8 tech companies',
+                        'Distributed 120 laptops to deserving students'
+                    ],
+                    timeline: 'Ongoing since March 2023',
+                    contact: 'interact.sf@email.com',
+                    website: 'www.interactsf.org/digital'
+                },
+                'mental-health': {
+                    name: 'Youth Mental Health Campaign',
+                    club: 'Interact Club of Melbourne',
+                    description: 'Raising awareness and providing resources for youth mental health in Australian schools.',
+                    objectives: [
+                        'Reach 10,000+ students with mental health education',
+                        'Train 200 student mental health ambassadors',
+                        'Create peer support networks in 15 schools',
+                        'Develop culturally sensitive mental health resources'
+                    ],
+                    achievements: [
+                        'Reached 12,000+ students across 20 schools',
+                        'Trained 250 mental health ambassadors',
+                        'Established peer support in all target schools',
+                        'Created resources in 8 languages'
+                    ],
+                    timeline: 'February 2024 - January 2025',
+                    contact: 'interact.melbourne@email.com',
+                    website: 'www.interactmelbourne.org/mentalhealth'
+                },
+                'cultural-festival': {
+                    name: 'Cultural Exchange Festival',
+                    club: 'Interact Club of Toronto',
+                    description: 'Annual celebration of cultural diversity promoting understanding and unity in multicultural Toronto.',
+                    objectives: [
+                        'Showcase cultures from 30+ countries',
+                        'Engage 2,000+ community members',
+                        'Provide platform for 100+ cultural performers',
+                        'Raise funds for international service projects'
+                    ],
+                    achievements: [
+                        'Hosted 5 successful annual festivals',
+                        'Represented 35+ cultures each year',
+                        'Attracted 2,500+ attendees annually',
+                        'Raised $25,000 for international projects'
+                    ],
+                    timeline: 'Annual event, June 2025 upcoming',
+                    contact: 'interact.toronto@email.com',
+                    website: 'www.interacttoronto.org/festival'
+                },
+                'urban-garden': {
+                    name: 'Urban Garden Project',
+                    club: 'Interact Club of Berlin',
+                    description: 'Transforming urban spaces into sustainable community gardens providing fresh produce and education.',
+                    objectives: [
+                        'Create 20 community gardens in underserved areas',
+                        'Produce 10,000+ kg of fresh vegetables annually',
+                        'Educate 500+ children on sustainable agriculture',
+                        'Reduce carbon footprint through local food production'
+                    ],
+                    achievements: [
+                        'Established 15 thriving community gardens',
+                        'Produced 8,500+ kg of fresh produce',
+                        'Educated 600+ children on gardening',
+                        'Reduced food waste by 30% in target neighborhoods'
+                    ],
+                    timeline: 'April 2023 - March 2025',
+                    contact: 'interact.berlin@email.com',
+                    website: 'www.interactberlin.org/gardens'
+                },
+                'literacy': {
+                    name: 'Literacy Tutoring Program',
+                    club: 'Interact Club of Mumbai',
+                    description: 'Providing free educational support to underprivileged children to improve literacy and academic performance.',
+                    objectives: [
+                        'Tutor 500+ children in reading and writing',
+                        'Improve literacy rates by 25% in target areas',
+                        'Create 10 community reading centers',
+                        'Train 100 high school tutors'
+                    ],
+                    achievements: [
+                        'Tutored 520+ children successfully',
+                        'Improved literacy rates by 32%',
+                        'Established 12 reading centers',
+                        'Trained 115 dedicated tutors'
+                    ],
+                    timeline: 'Ongoing since June 2023',
+                    contact: 'interact.mumbai@email.com',
+                    website: 'www.interactmumbai.org/literacy'
+                }
+            };
+
+            const project = projectDetails[projectId];
+            if (project) {
+                const modal = document.createElement('div');
+                modal.style.cssText = `
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    background: rgba(0,0,0,0.8);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 10000;
+                    padding: 2rem;
+                `;
+                
+                modal.innerHTML = `
+                    <div style="background: white; border-radius: 12px; padding: 2rem; max-width: 600px; width: 100%; max-height: 80vh; overflow-y: auto;">
+                        <h2 style="margin-bottom: 1rem; color: var(--primary-color);">${project.name}</h2>
+                        <p style="color: var(--text-light); margin-bottom: 1rem;"><strong>Club:</strong> ${project.club}</p>
+                        <p style="color: var(--text-light); margin-bottom: 1.5rem;">${project.description}</p>
+                        
+                        <h3 style="margin-bottom: 0.5rem; color: var(--text-dark);">Objectives:</h3>
+                        <ul style="margin-bottom: 1.5rem; color: var(--text-light);">
+                            ${project.objectives.map(obj => `<li>${obj}</li>`).join('')}
+                        </ul>
+                        
+                        <h3 style="margin-bottom: 0.5rem; color: var(--text-dark);">Achievements:</h3>
+                        <ul style="margin-bottom: 1.5rem; color: var(--text-light);">
+                            ${project.achievements.map(achievement => `<li>${achievement}</li>`).join('')}
+                        </ul>
+                        
+                        <div style="margin-bottom: 1rem;">
+                            <strong>Timeline:</strong> ${project.timeline}<br>
+                            <strong>Contact:</strong> ${project.contact}<br>
+                            <strong>Website:</strong> <a href="#" style="color: var(--primary-color);">${project.website}</a>
+                        </div>
+                        
+                        <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+                            <button class="btn btn-primary" onclick="this.closest('div[style*=fixed]').remove()">Close</button>
+                            <button class="btn btn-outline">Contact Club</button>
+                            <button class="btn btn-outline">Share Project</button>
+                        </div>
+                    </div>
+                `;
+                
+                document.body.appendChild(modal);
+                
+                // Close on outside click
+                modal.addEventListener('click', function(e) {
+                    if (e.target === modal) {
+                        modal.remove();
+                    }
+                });
+            }
+        }
+
+        function loadMoreProjects() {
+            showNotification('Loading more projects... This feature is coming soon!', 'info');
+        }
+
+        // Initialize with all projects shown
+        document.addEventListener('DOMContentLoaded', function() {
+            filterProjects('all');
+        });
+    </script>
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Interact Projects",
+        "description": "Explore inspiring service projects from Interact clubs worldwide making a real difference in their communities.",
+        "url": "https://sammychings27.xyz/projects/",
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {
+                    "@type": "Article",
+                    "name": "Clean Water Initiative",
+                    "description": "Installing water filtration systems in rural communities"
+                },
+                {
+                    "@type": "Article", 
+                    "name": "Digital Literacy Program",
+                    "description": "Teaching essential digital skills to underprivileged youth"
+                }
+            ]
+        }
+    }
+    </script>
+</body>
+</html>

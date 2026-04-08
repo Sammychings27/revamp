@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Access comprehensive resources for Interact clubs including project guides, leadership materials, and best practices.">
+    <meta name="keywords" content="Interact resources, club materials, leadership guides, project templates, service resources">
+    <meta name="author" content="Interact Global Hub">
+    <title>Resources - Interact Global Hub</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Resources - Interact Global Hub">
+    <meta property="og:description" content="Access comprehensive resources for Interact clubs including project guides, leadership materials, and best practices.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sammychings27.xyz/resources/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/style.css" as="style">
+    <link rel="preload" href="/assets/js/script.js" as="script">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="/index.html" class="nav-logo" aria-label="Interact Global Hub Home">
+                <span>Interact Global Hub</span>
+            </a>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="/index.html" class="nav-link">Home</a></li>
+                <li><a href="/about/index.html" class="nav-link">About Interact</a></li>
+                <li><a href="/find-a-club/index.html" class="nav-link">Find a Club</a></li>
+                <li><a href="/projects/index.html" class="nav-link">Projects</a></li>
+                <li><a href="/resources/index.html" class="nav-link active">Resources</a></li>
+                <li><a href="/add-clubs/index.html" class="nav-link">Add Clubs</a></li>
+                <li><a href="/programmer/sammychings.html" class="nav-link">About Developer</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <div class="hero-content">
+            <h1>Interact Resources</h1>
+            <p class="hero-subtitle">Comprehensive guides and materials to help your Interact club thrive and make a greater impact</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Resource Categories Section -->
+        <section class="section section-light" aria-labelledby="resource-categories">
+            <div class="container">
+                <div class="fade-in-up">
+                    <h2 id="resource-categories" class="text-center">Resource Categories</h2>
+                    <p class="text-center" style="max-width: 600px; margin: 0 auto 3rem;">
+                        Explore our comprehensive collection of resources designed to support every aspect of your Interact journey.
+                    </p>
+                </div>
+                
+                <div class="grid grid-4">
+                    <button class="card fade-in-up resource-btn" onclick="filterResources('all')" data-category="all">
+                        <div class="card-icon"> library </div>
+                        <h3 class="card-title">All Resources</h3>
+                        <p class="card-description">Browse complete collection</p>
+                    </button>
+                    
+                    <button class="card fade-in-up resource-btn" onclick="filterResources('leadership')" data-category="leadership">
+                        <div class="card-icon"> leadership </div>
+                        <h3 class="card-title">Leadership</h3>
+                        <p class="card-description">Leadership development guides</p>
+                    </button>
+                    
+                    <button class="card fade-in-up resource-btn" onclick="filterResources('projects')" data-category="projects">
+                        <div class="card-icon"> assignment </div>
+                        <h3 class="card-title">Projects</h3>
+                        <p class="card-description">Project planning templates</p>
+                    </button>
+                    
+                    <button class="card fade-in-up resource-btn" onclick="filterResources('marketing')" data-category="marketing">
+                        <div class="card-icon"> campaign </div>
+                        <h3 class="card-title">Marketing</h3>
+                        <p class="card-description">Promotion and outreach tools</p>
+                    </button>
+                    
+                    <button class="card fade-in-up resource-btn" onclick="filterResources('fundraising')" data-category="fundraising">
+                        <div class="card-icon"> payments </div>
+                        <h3 class="card-title">Fundraising</h3>
+                        <p class="card-description">Fundraising strategies</p>
+                    </button>
+                    
+                    <button class="card fade-in-up resource-btn" onclick="filterResources('meetings')" data-category="meetings">
+                        <div class="card-icon"> groups </div>
+                        <h3 class="card-title">Meetings</h3>
+                        <p class="card-description">Meeting management guides</p>
+                    </button>
+                    
+                    <button class="card fade-in-up resource-btn" onclick="filterResources('international')" data-category="international">
+                        <div class="card-icon"> public </div>
+                        <h3 class="card-title">International</h3>
+                        <p class="card-description">Global project resources</p>
+                    </button>
+                    
+                    <button class="card fade-in-up resource-btn" onclick="filterResources('training')" data-category="training">
+                        <div class="card-icon"> school </div>
+                        <h3 class="card-title">Training</h3>
+                        <p class="card-description">Skills development materials</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Resources Section -->
+        <section class="section" aria-labelledby="featured-resources">
+            <div class="container">
+                <h2 id="featured-resources" class="text-center fade-in-up">Featured Resources</h2>
+                <p class="text-center fade-in-up" style="max-width: 600px; margin: 0 auto 3rem;">
+                    Essential resources to help your club succeed and make a lasting impact.
+                </p>
+                
+                <div class="grid grid-3" id="resources-grid">
+                    <!-- Resource 1: Club Leadership Guide -->
+                    <article class="card fade-in-up resource-item" data-category="leadership,training">
+                        <div style="height: 200px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <span>menu_book</span>
+                        </div>
+                        <h3 class="card-title">Club Leadership Guide</h3>
+                        <p class="card-description">
+                            <strong>Type:</strong> Leadership Guide<br>
+                            <strong>Format:</strong> PDF<br>
+                            <strong>Pages:</strong> 45
+                        </p>
+                        <p class="card-description">
+                            Comprehensive guide covering roles, responsibilities, and best practices for Interact club leadership positions.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Leadership</span>
+                            <span class="badge" style="background: var(--accent-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Essential</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="downloadResource('leadership-guide')">Download</button>
+                    </article>
+                    
+                    <!-- Resource 2: Project Planning Toolkit -->
+                    <article class="card fade-in-up resource-item" data-category="projects,training">
+                        <div style="height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <span>assignment</span>
+                        </div>
+                        <h3 class="card-title">Project Planning Toolkit</h3>
+                        <p class="card-description">
+                            <strong>Type:</strong> Project Templates<br>
+                            <strong>Format:</strong> ZIP Package<br>
+                            <strong>Files:</strong> 12
+                        </p>
+                        <p class="card-description">
+                            Complete toolkit with templates, checklists, and guides for planning and executing successful service projects.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Projects</span>
+                            <span class="badge" style="background: var(--secondary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Popular</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="downloadResource('project-toolkit')">Download</button>
+                    </article>
+                    
+                    <!-- Resource 3: Marketing & Promotion Guide -->
+                    <article class="card fade-in-up resource-item" data-category="marketing,projects">
+                        <div style="height: 200px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <span>campaign</span>
+                        </div>
+                        <h3 class="card-title">Marketing & Promotion Guide</h3>
+                        <p class="card-description">
+                            <strong>Type:</strong> Marketing Guide<br>
+                            <strong>Format:</strong> PDF<br>
+                            <strong>Pages:</strong> 32
+                        </p>
+                        <p class="card-description">
+                            Strategies and templates for promoting your club, events, and projects to attract members and community support.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Marketing</span>
+                            <span class="badge" style="background: var(--accent-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">New</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="downloadResource('marketing-guide')">Download</button>
+                    </article>
+                    
+                    <!-- Resource 4: Fundraising Playbook -->
+                    <article class="card fade-in-up resource-item" data-category="fundraising,projects">
+                        <div style="height: 200px; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <span>payments</span>
+                        </div>
+                        <h3 class="card-title">Fundraising Playbook</h3>
+                        <p class="card-description">
+                            <strong>Type:</strong> Fundraising Guide<br>
+                            <strong>Format:</strong> PDF<br>
+                            <strong>Pages:</strong> 38
+                        </p>
+                        <p class="card-description">
+                            Proven fundraising strategies, event ideas, and donor engagement techniques for Interact clubs.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Fundraising</span>
+                            <span class="badge" style="background: var(--secondary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Popular</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="downloadResource('fundraising-playbook')">Download</button>
+                    </article>
+                    
+                    <!-- Resource 5: Meeting Management Guide -->
+                    <article class="card fade-in-up resource-item" data-category="meetings,leadership">
+                        <div style="height: 200px; background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: var(--text-dark); font-size: 3rem;">
+                            <span>groups</span>
+                        </div>
+                        <h3 class="card-title">Meeting Management Guide</h3>
+                        <p class="card-description">
+                            <strong>Type:</strong> Meeting Guide<br>
+                            <strong>Format:</strong> PDF<br>
+                            <strong>Pages:</strong> 28
+                        </p>
+                        <p class="card-description">
+                            Best practices for running effective club meetings, including agendas, facilitation techniques, and engagement strategies.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">Meetings</span>
+                            <span class="badge" style="background: var(--accent-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Essential</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="downloadResource('meeting-guide')">Download</button>
+                    </article>
+                    
+                    <!-- Resource 6: International Project Guide -->
+                    <article class="card fade-in-up resource-item" data-category="international,projects">
+                        <div style="height: 200px; background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; color: var(--text-dark); font-size: 3rem;">
+                            <span>public</span>
+                        </div>
+                        <h3 class="card-title">International Project Guide</h3>
+                        <p class="card-description">
+                            <strong>Type:</strong> International Guide<br>
+                            <strong>Format:</strong> PDF<br>
+                            <strong>Pages:</strong> 42
+                        </p>
+                        <p class="card-description">
+                            Guide for planning and executing international service projects, including partnerships and cultural considerations.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <span class="badge" style="background: var(--primary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem; margin-right: 0.5rem;">International</span>
+                            <span class="badge" style="background: var(--secondary-color); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.875rem;">Advanced</span>
+                        </div>
+                        <button class="btn btn-outline" style="margin-top: 1rem; width: 100%;" onclick="downloadResource('international-guide')">Download</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resource Categories Detail Section -->
+        <section class="section section-light" aria-labelledby="resource-library">
+            <div class="container">
+                <h2 id="resource-library" class="text-center fade-in-up">Complete Resource Library</h2>
+                <p class="text-center fade-in-up" style="max-width: 600px; margin: 0 auto 3rem;">
+                    Browse our complete collection of downloadable resources organized by category.
+                </p>
+                
+                <div class="grid grid-2">
+                    <!-- Leadership Resources -->
+                    <div class="card fade-in-up">
+                        <h3 class="card-title">Leadership Development</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('president-guide')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>President's Handbook</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Complete guide for club presidents</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('secretary-guide')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Secretary's Guide</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Record-keeping and communication</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('treasurer-guide')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Treasurer's Guide</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Financial management basics</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0;">
+                                <a href="#" onclick="downloadResource('leadership-skills')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Leadership Skills Workshop</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Interactive training materials</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Project Resources -->
+                    <div class="card fade-in-up">
+                        <h3 class="card-title">Project Management</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('project-template')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Project Proposal Template</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Standardized project planning form</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('budget-template')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Budget Planning Template</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Financial planning spreadsheet</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('impact-assessment')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Impact Assessment Guide</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Measuring project success</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0;">
+                                <a href="#" onclick="downloadResource('risk-management')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Risk Management Checklist</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Safety and planning considerations</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Marketing Resources -->
+                    <div class="card fade-in-up">
+                        <h3 class="card-title">Marketing & Communication</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('social-media-kit')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Social Media Kit</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Templates and posting schedule</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('press-release-template')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Press Release Template</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Media outreach format</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('brand-guidelines')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Brand Guidelines</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Logo and messaging standards</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0;">
+                                <a href="#" onclick="downloadResource('photo-guidelines')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Photography Guidelines</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Best practices for project photos</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Training Resources -->
+                    <div class="card fade-in-up">
+                        <h3 class="card-title">Training & Development</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('new-member-orientation')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>New Member Orientation</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Welcome presentation and materials</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('public-speaking')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Public Speaking Workshop</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Presentation skills training</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--border-color);">
+                                <a href="#" onclick="downloadResource('team-building')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Team Building Activities</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Icebreakers and group exercises</span>
+                                </a>
+                            </li>
+                            <li style="padding: 0.75rem 0;">
+                                <a href="#" onclick="downloadResource('conflict-resolution')" style="text-decoration: none; color: var(--text-dark);">
+                                    <strong>Conflict Resolution Guide</strong><br>
+                                    <span style="color: var(--text-light); font-size: 0.9rem;">Managing disagreements constructively</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Request Resources Section -->
+        <section class="section section-dark" aria-labelledby="request-resources">
+            <div class="container">
+                <div class="text-center fade-in-up">
+                    <h2 id="request-resources">Can't Find What You Need?</h2>
+                    <p style="max-width: 600px; margin: 0 auto 2rem;">
+                        We're constantly developing new resources. Let us know what would help your club succeed and we'll work on creating it.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#resource-request" class="btn btn-primary">Request a Resource</a>
+                        <a href="/add-clubs/index.html" class="btn btn-secondary">Share Your Own</a>
+                    </div>
+                </div>
+                
+                <!-- Resource Request Form -->
+                <div class="card fade-in-up" style="max-width: 600px; margin: 3rem auto 0; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);" id="resource-request">
+                    <h3 style="color: white; margin-bottom: 1.5rem;">Request a Custom Resource</h3>
+                    <form id="resource-request-form">
+                        <div class="form-group">
+                            <label for="resource-type" class="form-label" style="color: white;">Resource Type</label>
+                            <select id="resource-type" class="form-select" style="background: rgba(255,255,255,0.9);">
+                                <option value="">Select type</option>
+                                <option value="leadership">Leadership Guide</option>
+                                <option value="project">Project Template</option>
+                                <option value="marketing">Marketing Material</option>
+                                <option value="training">Training Resource</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="resource-description" class="form-label" style="color: white;">Describe What You Need</label>
+                            <textarea id="resource-description" class="form-textarea" style="background: rgba(255,255,255,0.9);" rows="4" placeholder="Please describe the resource you need and how it would help your club..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email" class="form-label" style="color: white;">Your Email</label>
+                            <input type="email" id="contact-email" class="form-input" style="background: rgba(255,255,255,0.9);" placeholder="your.email@example.com">
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary">Submit Request</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Interact Global Hub</h3>
+                    <p>Connecting youth leaders worldwide through service, leadership, and global understanding.</p>
+                    <p>© 2025 Interact Global Hub · Service Above Self</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="/about/index.html">About Interact</a></li>
+                        <li><a href="/find-a-club/index.html">Find a Club</a></li>
+                        <li><a href="/projects/index.html">Projects</a></li>
+                        <li><a href="/resources/index.html">Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Get Involved</h3>
+                    <ul class="footer-links">
+                        <li><a href="/add-clubs/index.html">Add Your Club</a></li>
+                        <li><a href="/projects/index.html">Submit Project</a></li>
+                        <li><a href="/resources/index.html">Share Resources</a></li>
+                        <li><a href="/programmer/sammychings.html">Contact Developer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://www.rotary.org/en/get-involved/interact-clubs" target="_blank" rel="noopener">Rotary International</a></li>
+                        <li><a href="https://www.facebook.com/RotaryInternational/" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a href="https://twitter.com/Rotary" target="_blank" rel="noopener">Twitter</a></li>
+                        <li><a href="https://www.instagram.com/rotaryinternational/" target="_blank" rel="noopener">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Interact Global Hub. All rights reserved. | <a href="/privacy.html" style="color: inherit;">Privacy Policy</a> | <a href="/terms.html" style="color: inherit;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/assets/js/script.js"></script>
+    
+    <!-- Resource Functionality -->
+    <script>
+        // Resource filtering functionality
+        function filterResources(category) {
+            const resourceItems = document.querySelectorAll('.resource-item');
+            const resourceBtns = document.querySelectorAll('.resource-btn');
+            
+            // Update active button state
+            resourceBtns.forEach(btn => {
+                if (btn.dataset.category === category) {
+                    btn.style.border = '2px solid var(--primary-color)';
+                    btn.style.transform = 'scale(1.05)';
+                } else {
+                    btn.style.border = '';
+                    btn.style.transform = '';
+                }
+            });
+            
+            // Filter resources
+            resourceItems.forEach(item => {
+                if (category === 'all' || item.dataset.category.includes(category)) {
+                    item.style.display = 'block';
+                    item.classList.add('fade-in-up');
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+            
+            // Show notification
+            const categoryName = category === 'all' ? 'all resources' : category + ' resources';
+            showNotification(`Showing ${categoryName}`, 'info');
+        }
+
+        // Resource download functionality
+        function downloadResource(resourceId) {
+            // Simulate resource download
+            const resources = {
+                'leadership-guide': 'Club Leadership Guide.pdf',
+                'project-toolkit': 'Project Planning Toolkit.zip',
+                'marketing-guide': 'Marketing & Promotion Guide.pdf',
+                'fundraising-playbook': 'Fundraising Playbook.pdf',
+                'meeting-guide': 'Meeting Management Guide.pdf',
+                'international-guide': 'International Project Guide.pdf',
+                'president-guide': 'President Handbook.pdf',
+                'secretary-guide': 'Secretary Guide.pdf',
+                'treasurer-guide': 'Treasurer Guide.pdf',
+                'leadership-skills': 'Leadership Skills Workshop.pdf',
+                'project-template': 'Project Proposal Template.docx',
+                'budget-template': 'Budget Planning Template.xlsx',
+                'impact-assessment': 'Impact Assessment Guide.pdf',
+                'risk-management': 'Risk Management Checklist.pdf',
+                'social-media-kit': 'Social Media Kit.zip',
+                'press-release-template': 'Press Release Template.docx',
+                'brand-guidelines': 'Brand Guidelines.pdf',
+                'photo-guidelines': 'Photography Guidelines.pdf',
+                'new-member-orientation': 'New Member Orientation.pptx',
+                'public-speaking': 'Public Speaking Workshop.pdf',
+                'team-building': 'Team Building Activities.pdf',
+                'conflict-resolution': 'Conflict Resolution Guide.pdf'
+            };
+            
+            const fileName = resources[resourceId];
+            if (fileName) {
+                showNotification(`Downloading ${fileName}...`, 'success');
+                
+                // Simulate download progress
+                setTimeout(() => {
+                    showNotification(`${fileName} downloaded successfully!`, 'success');
+                }, 1500);
+            } else {
+                showNotification('Resource not found. Please try again.', 'error');
+            }
+        }
+
+        // Resource request form
+        document.getElementById('resource-request-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const resourceType = document.getElementById('resource-type').value;
+            const description = document.getElementById('resource-description').value;
+            const email = document.getElementById('contact-email').value;
+            
+            if (resourceType && description && email) {
+                showNotification('Resource request submitted successfully! We\'ll review your request and contact you soon.', 'success');
+                
+                // Reset form
+                this.reset();
+            } else {
+                showNotification('Please fill in all required fields.', 'error');
+            }
+        });
+
+        // Initialize with all resources shown
+        document.addEventListener('DOMContentLoaded', function() {
+            filterResources('all');
+        });
+    </script>
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Interact Resources",
+        "description": "Access comprehensive resources for Interact clubs including project guides, leadership materials, and best practices.",
+        "url": "https://sammychings27.xyz/resources/",
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {
+                    "@type": "DigitalDocument",
+                    "name": "Club Leadership Guide",
+                    "description": "Comprehensive guide covering roles and responsibilities for Interact club leadership"
+                },
+                {
+                    "@type": "DigitalDocument",
+                    "name": "Project Planning Toolkit", 
+                    "description": "Complete toolkit with templates and guides for planning service projects"
+                }
+            ]
+        }
+    }
+    </script>
+</body>
+</html>
